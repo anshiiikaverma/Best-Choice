@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Best Choice Café</title>
+    <!-- Link to external CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Modern Bold Font: Outfit -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Custom Cursor Glow Effect -->
+    <div id="cursor-glow"></div>
+
+    <!-- Glassmorphic Navigation -->
+    <nav class="glass-nav">
+        <h1 class="logo">BCC.</h1>
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#menu">Menu</a>
+            <a href="#offers">Offers</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="hero-content hidden">
+            <h1 class="huge-text">Best Choice Café</h1>
+            <p class="tagline">Where Taste Hits Different.</p>
+            <a href="#menu" class="btn-primary">Explore Menu</a>
+        </div>
+        <!-- Animated Floating Background Shapes -->
+        <div class="floating-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container hidden">
+            <h2 class="section-title">Unapologetically Good.</h2>
+            <p class="punchy-text">We don't do average. We pour attitude into every cup and bake perfection into every bite. Bold flavors, uncompromising quality, and a vibe that just hits right.</p>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <div class="container">
+            <h2 class="section-title hidden">The Lineup.</h2>
+            <div class="menu-grid">
+                <!-- Menu Cards -->
+                <div class="menu-card glass-card hidden" style="--delay: 0.1s">
+                    <img src="images/coffee_1772809534784.png" alt="Coffee" class="card-img">
+                    <h3>Coffee</h3>
+                    <p>Liquid energy, brewed to perfection. No weak stuff here.</p>
+                </div>
+                <div class="menu-card glass-card hidden" style="--delay: 0.2s">
+                    <img src="images/snack_1772809767140.png" alt="Croissant Snack" class="card-img">
+                    <h3>Snacks</h3>
+                    <p>Crispy, savory, and exactly what you need right now.</p>
+                </div>
+                <div class="menu-card glass-card hidden" style="--delay: 0.3s">
+                    <img src="images/dessert_1772809788434.png" alt="Cake Dessert" class="card-img">
+                    <h3>Desserts</h3>
+                    <p>Decadent, sweet, and zero regrets. You deserve it.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offers Section -->
+    <section class="offers" id="offers">
+        <div class="container">
+            <h2 class="section-title hidden">Best Sellers.</h2>
+            <div class="offer-flex">
+                <div class="offer-item hidden">
+                    <span class="badge animated-badge">Hot🔥</span>
+                    <h3>The Obsidian Mocha</h3>
+                    <p>Dark chocolate, double espresso, pure attitude.</p>
+                </div>
+                <div class="offer-item hidden" style="--delay: 0.2s">
+                    <span class="badge animated-badge">New✨</span>
+                    <h3>Pastel Cloud Croissant</h3>
+                    <p>Flaky pastry filled with lavender-infused cream.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <h2 class="section-title hidden">The Vibe.</h2>
+            <div class="gallery-grid">
+                <!-- Gallery items with actual cafe images -->
+                <div class="gallery-item hidden"><img src="images/gallery_2_1772809557827.png" alt="Latte Art" class="gallery-img"></div>
+                <div class="gallery-item hidden"><img src="images/gallery_3_1772809687247.png" alt="Outdoor Seating" class="gallery-img"></div>
+                <div class="gallery-item hidden"><img src="images/gallery_4_1772809711730.png" alt="Cafe Table" class="gallery-img"></div>
+                <div class="gallery-item hidden"><div class="img-placeholder pastel-1"></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container hidden">
+            <h2 class="section-title">Hit Us Up.</h2>
+            <form class="glass-form" id="contactForm">
+                <div class="input-group">
+                    <input type="text" id="name" required placeholder="Your Name">
+                </div>
+                <div class="input-group">
+                    <input type="email" id="email" required placeholder="Your Email">
+                </div>
+                <div class="input-group">
+                    <textarea id="message" required placeholder="What's on your mind?"></textarea>
+                </div>
+                <!-- Animated Submit Button -->
+                <button type="submit" class="btn-primary">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Link to external JS -->
+    <script src="script.js"></script>
+</body>
+</html>
